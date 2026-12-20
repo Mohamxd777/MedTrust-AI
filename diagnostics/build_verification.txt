@@ -10,9 +10,9 @@ UPLOAD: NOT PERFORMED during repository packaging.
 Last flashed program remains Sensor_Diagnostic, not this full application.
 Compilation is not verification of human sensor accuracy or motor operation.
 
-Source SHA-256 identities:
+Source SHA-256 identities (canonical LF text, matching repository content):
 b2498c0b6d7484024657406c888ba37fa1c45be8c9793d7372498c2af53e3c37  MediTrustBand/HeartRateReading.h
-f826608e521e1d87492b20f42401934f28543ae1803aca9d99088eb5bd105377  MediTrustBand/MediTrustBand.ino
+f9a4f37f660a260de482a31cc3eeae8a2e5bb5a381e4446c5a8b0cee7e8ff3fe  MediTrustBand/MediTrustBand.ino
 d47342c890354366791e544322f99663db406e429b77502b717e75de451d0798  MediTrustBand/OpticalSampler.h
 640581b55bd6e0feb9ca1228b24dacad412b65bdee60dc2bbc663cd7990160ee  MediTrustBand/OpticalSignalQuality.h
 c6a6c64f1204c36401cd50c9db68afca498d9ef9e7fe6ff46ab9219f6590689f  MediTrustBand/OpticalVitals.h
