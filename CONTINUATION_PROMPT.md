@@ -5,7 +5,7 @@ Repository/workspace:
 
 If you are using the supplied source ZIP on another machine, locate its root by `README.md` rather than assuming the original Windows path.
 
-Read `AGENTS.md`, `README.md`, `HANDOFF.md`, `diagnostics/README.md`, and the current code first. Check Git status and preserve existing work. Incorporate any new photos or measurements I provide; do not ask again for information already supplied in the new session. The checkpoint branch is `codex/medtrust-handoff`; this is a local Git repository, with no remote hosting performed.
+Read `AGENTS.md`, `README.md`, `HANDOFF.md`, `diagnostics/README.md`, and the current code first. Check Git status and preserve existing work. Incorporate any new photos or measurements I provide; do not ask again for information already supplied in the new session. The checkpoint branch is `codex/medtrust-handoff`; the private GitHub remote is `https://github.com/Mohamxd777/MedTrust-AI` and the continuation branch is `codex/medtrust-handoff`.
 
 What is already done:
 - ESP32-D0WD-V3 firmware compiles/uploads using ESP32 Arduino core 3.3.3 and Arduino CLI 1.2.0. USB was CP210x on COM13, but enumerate it again because it often disappears when unplugged.

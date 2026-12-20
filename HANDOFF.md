@@ -6,7 +6,7 @@
 
 At this checkpoint, **Sensor_Diagnostic** is flashed. It leaves GPIO5 LOW and does not run BLE, SOS, fall detection, or the full UI. The full application and other diagnostics are preserved separately. Never infer the flashed program from the name of a build directory.
 
-The workspace is `C:\Users\modya\Documents\ChatGPT\MedTrust AI`. The repository was initially empty/uncommitted; this handoff creates a local checkpoint on `codex/medtrust-handoff`. No remote hosting has been performed. Existing Word reports are retained on disk and ignored by this code repository.
+The workspace is `C:\Users\modya\Documents\ChatGPT\MedTrust AI`. The repository was initially empty/uncommitted; this handoff creates a local checkpoint on `codex/medtrust-handoff`. The checkpoint is now hosted in the private GitHub repository https://github.com/Mohamxd777/MedTrust-AI on branch `codex/medtrust-handoff`; remote `origin` was added after the original local handoff. Existing Word reports are retained on disk and ignored by this code repository.
 
 ## Hardware and working configuration
 

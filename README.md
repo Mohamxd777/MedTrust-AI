@@ -36,7 +36,7 @@ Do not equate a successful upload, high IR count, algorithm validity flag, synth
 | `docs/DEVELOPMENT_HISTORY.md` | Previous append-only notes, retained as history; current README/handoff take precedence |
 | `CONTINUATION_PROMPT.md`, `HANDOFF.md`, `AGENTS.md` | Instructions and factual context for the next session |
 
-Generated builds, executables, virtual environments, and existing Word reports are ignored. Existing reports remain on disk. No Git remote is configured by this handoff, and nothing has been published remotely.
+Generated builds, executables, virtual environments, and existing Word reports are ignored. Existing reports remain on disk. The checkpoint is hosted in the private GitHub repository [Mohamxd777/MedTrust-AI](https://github.com/Mohamxd777/MedTrust-AI). The continuation branch is `codex/medtrust-handoff`.
 
 ## Wiring
 
