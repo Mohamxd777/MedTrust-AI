@@ -1,0 +1,15 @@
+Software verification: 2026-12-20T23:41:02.7445993+02:00
+These are software tests, not human measurement accuracy validation.
+PASS heart_rate_reading_test
+Heart-rate acquisition, contact reset, stale data, noise, and timer rollover: PASS
+PASS optical_vitals_test
+Paired optical windows, validity, contact loss, stale data, gaps, clipping, and vibration timing: PASS
+PASS optical_signal_quality_test
+Pulse periodicity vs. curved baseline, wrong period, and high-rate waveform: PASS
+PASS reference_optical_algorithm_test
+Synthetic 72 BPM: HR=71 valid=1; O2=100 valid=1
+Installed reference algorithm: synthetic pulse, reacquisition, and flat-signal rejection PASS
+REPLAY sensor_finger_100hz.txt
+Windows=26 acceptedHR=0 acceptedO2=0; last q=0.000 r=0.158
+REPLAY sensor_second_finger_gain_test.txt
+Windows=16 acceptedHR=0 acceptedO2=0; last q=0.169 r=0.524

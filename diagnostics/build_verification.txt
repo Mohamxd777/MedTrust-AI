@@ -1,0 +1,19 @@
+Full-source build verification: 2026-12-20T23:49:06.578875+02:00
+Command: pwsh -File tools/build.ps1 -Sketch MediTrustBand
+Result: PASS; exit code 0
+Arduino CLI: 1.2.0; ESP32 Arduino core: 3.3.3
+FQBN: esp32:esp32:esp32
+Program storage: 1142703 / 1310720 bytes (87%)
+Global variables: 43056 / 327680 bytes (13%); remaining 284624 bytes
+Latest local periodicity-peak/prominence fix included in this source build.
+UPLOAD: NOT PERFORMED during repository packaging.
+Last flashed program remains Sensor_Diagnostic, not this full application.
+Compilation is not verification of human sensor accuracy or motor operation.
+
+Source SHA-256 identities:
+b2498c0b6d7484024657406c888ba37fa1c45be8c9793d7372498c2af53e3c37  MediTrustBand/HeartRateReading.h
+f826608e521e1d87492b20f42401934f28543ae1803aca9d99088eb5bd105377  MediTrustBand/MediTrustBand.ino
+d47342c890354366791e544322f99663db406e429b77502b717e75de451d0798  MediTrustBand/OpticalSampler.h
+640581b55bd6e0feb9ca1228b24dacad412b65bdee60dc2bbc663cd7990160ee  MediTrustBand/OpticalSignalQuality.h
+c6a6c64f1204c36401cd50c9db68afca498d9ef9e7fe6ff46ab9219f6590689f  MediTrustBand/OpticalVitals.h
+f568201e990d1dd1348704eed0be2189323ac625e5e735fe046c34ab35e4faaa  MediTrustBand/VibrationTiming.h

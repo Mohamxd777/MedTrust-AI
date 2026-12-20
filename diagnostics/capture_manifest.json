@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-20T23:44:39.926141+02:00",
+  "purpose": "Identify local raw diagnostic evidence; not clinical validation.",
+  "captures": [
+    {
+      "file": "sensor_boot.txt",
+      "bytes": 44680,
+      "sha256": "93d630c107aed9b715fd6b3ff7622af46e48dff742a04d7aaa5d8a50793b1938",
+      "sample_records": 1,
+      "result_records": 0,
+      "error_records": 1840,
+      "has_samples_and_no_reported_errors": false
+    },
+    {
+      "file": "sensor_finger_100hz.txt",
+      "bytes": 95207,
+      "sha256": "072f7fd4cef7a3f947231d66c23efe3200953f1628881d8f54f30236f8db749a",
+      "sample_records": 2993,
+      "result_records": 30,
+      "error_records": 0,
+      "observed_samples_per_second": 99.77324263038548,
+      "index_discontinuities": 0,
+      "red_range": [
+        95242,
+        96404
+      ],
+      "ir_range": [
+        111313,
+        112771
+      ],
+      "has_samples_and_no_reported_errors": true
+    },
+    {
+      "file": "sensor_raw_25hz.txt",
+      "bytes": 344777,
+      "sha256": "0edb04c7199133b49cbcf55e4a80e7f945b468d756d12e943f8c5d123c754c06",
+      "sample_records": 0,
+      "result_records": 0,
+      "error_records": 14990,
+      "has_samples_and_no_reported_errors": false
+    },
+    {
+      "file": "sensor_second_finger_gain_test.txt",
+      "bytes": 69341,
+      "sha256": "4b2fa19d642f9184a551940d84219c89397c84641def63075586477164e9ac30",
+      "sample_records": 1993,
+      "result_records": 16,
+      "error_records": 0,
+      "observed_samples_per_second": 99.74962443665498,
+      "index_discontinuities": 0,
+      "red_range": [
+        56493,
+        190804
+      ],
+      "ir_range": [
+        83503,
+        222055
+      ],
+      "has_samples_and_no_reported_errors": true
+    },
+    {
+      "file": "sensor_transport_check.txt",
+      "bytes": 11072,
+      "sha256": "96a0bba52fff7aa3d2313b9e97379b3431c2d2f9fabb837ae4cd742be2269d19",
+      "sample_records": 399,
+      "result_records": 0,
+      "error_records": 0,
+      "observed_samples_per_second": 99.74937343358395,
+      "index_discontinuities": 0,
+      "red_range": [
+        643,
+        3420
+      ],
+      "ir_range": [
+        4269,
+        77606
+      ],
+      "has_samples_and_no_reported_errors": true
+    }
+  ]
+}

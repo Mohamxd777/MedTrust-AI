@@ -1,0 +1,11 @@
+* text=auto
+*.md text eol=lf
+*.ino text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+# Preserve captured bytes and the exact original attachment.
+/diagnostics/*.txt -text
+/archive/** -text
